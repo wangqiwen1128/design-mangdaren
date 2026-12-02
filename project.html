@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- 标题由 js/project.js 根据当前项目自动写入 -->
+  <title>项目详情 — YOUR NAME</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============ 顶部导航 ============ -->
+  <header class="nav">
+    <a href="index.html" class="nav__logo">YOUR NAME<span>.</span></a>
+    <nav class="nav__menu">
+      <a href="index.html#works">← 返回作品</a>
+    </nav>
+  </header>
+
+  <!-- ============ 项目正文（JS 渲染） ============ -->
+  <main class="project" id="projectPage">
+
+    <!-- 项目头图 / 标题区 -->
+    <section class="project__hero">
+      <p class="project__meta" id="projectMeta"></p>
+      <h1 class="project__title" id="projectTitle"></h1>
+      <p class="project__desc" id="projectDesc"></p>
+    </section>
+
+    <!-- 长图画廊：封面 + 补充大图 + 视频，JS 依次渲染 -->
+    <section class="project__gallery" id="projectGallery"></section>
+
+    <!-- 上一个 / 下一个项目 -->
+    <nav class="project__pager">
+      <a class="pager__prev" id="prevLink" href="index.html#works">← 上一个项目</a>
+      <a class="pager__next" id="nextLink" href="index.html#works">下一个项目 →</a>
+    </nav>
+  </main>
+
+  <!-- ============ 项目不存在提示（默认隐藏） ============ -->
+  <main class="project project--empty" id="projectEmpty" hidden>
+    <h1 class="project__title">项目不存在或已被移除</h1>
+    <p class="project__desc">请返回作品列表查看其它项目。</p>
+    <a class="btn btn--primary" href="index.html#works">返回作品列表</a>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 YOUR NAME · Designed & Built by yourself</p>
+  </footer>
+
+  <script src="projects-data.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>

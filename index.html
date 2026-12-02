@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ✏️ 在这里改：网页标题（浏览器标签上显示的文字） -->
+  <title>MANGDAREN-启文 — 视觉设计师作品集</title>
+  <meta name="description" content="视觉设计师个人作品集：品牌平面、海报包装、动态视觉与视频作品。" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- 可选：Google 字体（国内访问慢的话可删掉下面两行，用系统字体） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============ 顶部导航 ============ -->
+  <header class="nav">
+    <a href="#top" class="nav__logo">MANGDAREN-启文<span>.</span></a>
+    <nav class="nav__menu">
+      <a href="#about">关于</a>
+      <a href="#works">作品</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </header>
+
+  <!-- ============ 首屏 Hero ============ -->
+  <section class="hero" id="top">
+    <p class="hero__eyebrow">VISUAL DESIGNER · 2019—NOW</p>
+    <h1 class="hero__title">
+      以视觉表达<br />讲好每一个<span class="accent">品牌故事</span>
+    </h1>
+    <!-- ✏️ 在这里改：一句话简介 -->
+    <p class="hero__desc">
+      专注品牌平面、海报包装与动态视觉创作，擅长把抽象概念转化为有冲击力的视觉语言。
+    </p>
+    <div class="hero__actions">
+      <a href="#works" class="btn btn--primary">查看作品</a>
+      <a href="#contact" class="btn btn--ghost">联系我</a>
+    </div>
+  </section>
+
+  <!-- ============ 关于我 ============ -->
+  <section class="section" id="about">
+    <div class="section__head">
+      <h2 class="section__title">关于我</h2>
+    </div>
+    <div class="about">
+      <div class="about__text">
+        <!-- ✏️ 在这里改：个人介绍，3—5 句即可 -->
+        <p>
+          你好，我是 <strong>启文</strong>，一名常驻西安的视觉设计师。多年来服务过消费品牌、文化活动与新媒体项目，
+          覆盖品牌视觉、海报排版、包装设计、插画以及短视频动态视觉等方向。
+        </p>
+        <p>
+          我相信好的设计是「克制」与「表达」的平衡：既有清晰的信息层级，也有让人停留的画面张力。
+        </p>
+      </div>
+      <ul class="about__skills">
+        <!-- ✏️ 在这里改：擅长方向 / 软件 -->
+        <li>品牌视觉 / VI</li>
+        <li>海报 · 包装 · 插画</li>
+        <li>动态视觉 / 短视频</li>
+        <li>Photoshop · Illustrator · After Effects · C4D</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 作品展示 ============ -->
+  <section class="section" id="works">
+    <div class="section__head">
+      <h2 class="section__title">精选作品</h2>
+      <!-- 分类筛选：data-filter 与卡片 data-category 对应 -->
+      <div class="filter">
+        <button class="filter__btn is-active" data-filter="all">服务品牌</button>
+        <button class="filter__btn" data-filter="brand">品牌店铺</button>
+        <button class="filter__btn" data-filter="poster">详情设计</button>
+        <button class="filter__btn" data-filter="motion">主图案例</button>
+        <button class="filter__btn" data-filter="motion">视频剪辑</button>
+      </div>
+    </div>
+
+    <!--
+      📌 作品卡片说明（复制任意一整段 <article class="card">…</article> 即可新增作品）
+      - data-category: brand / poster / motion，用于顶部筛选
+      - 图片卡片：把 <img> 的 src 换成 assets/images/ 里的图片
+      - 视频卡片（本地 mp4）：把 <video> 的 src 换成 assets/videos/ 里的视频，去掉 img
+      - 视频卡片（外部嵌入 B站/YouTube/Vimeo）：见本文件最底部「嵌入视频示例」注释
+      - 点击卡片会打开详情弹窗，文案改在 data-* 属性里
+      - data-gallery（可选）：详情长页面里的补充大图，英文逗号分隔，支持多张，纵向依次排列
+    -->
+    <div class="grid" id="grid">
+
+      <!-- 卡片 1：品牌店铺-美德乐（图片） -->
+      <!-- data-gallery：详情长页面里除封面外的其它大图，逗号分隔；不需要可删掉这一行 -->
+      <article class="card" data-category="brand" data-href="project.html?id=brand-01"
+        data-title="XX 品牌视觉识别系统"
+        data-desc="为消费品牌搭建的完整 VI：标志、标准色、字体规范与应用延展。涵盖门店物料、包装与线上头像体系。"
+        data-meta="品牌设计 · 2025"
+        data-gallery="assets/images/cover-2.svg, assets/images/cover-4.svg, assets/images/cover-5.svg">
+        <div class="card__media">
+          <img src="assets/images/medela.jpg.jpg" alt="品牌视觉作品封面" loading="lazy" />
+        </div>
+        <div class="card__info">
+          <h3>美德乐品牌店铺视觉统</h3>
+          <p>品牌店铺设计 · 2025</p>
+        </div>
+      </article>
+
+      <!-- 卡片 2：海报 / 包装（图片） -->
+      <article class="card" data-category="poster" data-href="project.html?id=poster-01"
+        data-title="节气主题系列海报"
+        data-desc="以二十四节气为线索的系列海报，通过版式、色彩与图形语言传达季节情绪，共 12 张。"
+        data-meta="海报设计 · 2024">
+        <div class="card__media">
+          <img src="assets/images/ible.jpg" alt="海报作品封面" loading="lazy" />
+        </div>
+        <div class="card__info">
+          <h3>ible净化器详情设计</h3>
+          <p>详情页设计 · 2026</p>
+        </div>
+      </article>
+
+            <!-- 卡片 3：品牌店铺-谷图（图片） -->
+      <article class="card" data-category="brand" data-href="project.html?id=brand-02"
+        data-title="文化活动主视觉"
+        data-desc="为城市文化艺术节设计的主视觉系统：主 KV、延展物料、导视与社交媒体配图。"
+        data-meta="活动视觉 · 2023">
+        <div class="card__media">
+          <img src="assets/images/gotowoco.jpg" alt="活动主视觉作品封面" loading="lazy" />
+        </div>
+        <div class="card__info">
+          <h3>谷图沃克全案设计</h3>
+          <p>品牌全案设计 · 2023</p>
+        </div>
+      </article>
+
+            <!-- 卡片 4：海报 / 包装（图片） -->
+      <article class="card" data-category="poster" data-href="project.html?id=poster-01"
+        data-title="节气主题系列海报"
+        data-desc="以二十四节气为线索的系列海报，通过版式、色彩与图形语言传达季节情绪，共 12 张。"
+        data-meta="海报设计 · 2024">
+        <div class="card__media">
+          <img src="assets/images/gotowoco.jpg" alt="海报作品封面" loading="lazy" />
+        </div>
+        <div class="card__info">
+          <h3>谷图沃克全案设计</h3>
+          <p>品牌全案设计 · 2026</p>
+        </div>
+      </article>
+
+             <!-- 卡片 5：海报 / 包装（图片） -->
+      <article class="card" data-category="poster" data-href="project.html?id=poster-01"
+        data-title="节气主题系列海报"
+        data-desc="以二十四节气为线索的系列海报，通过版式、色彩与图形语言传达季节情绪，共 12 张。"
+        data-meta="海报设计 · 2024">
+        <div class="card__media">
+          <img src="assets/images/YAPEI.jpg" alt="海报作品封面" loading="lazy" />
+        </div>
+        <div class="card__info">
+          <h3>雅培安全素详情设计</h3>
+          <p>详情页设计 · 2026</p>
+        </div>
+      </article>
+
+       <!-- 卡片 6：品牌（图片） -->
+      <article class="card" data-category="brand" data-href="project.html?id=brand-02"
+        data-title="文化活动主视觉"
+        data-desc="为城市文化艺术节设计的主视觉系统：主 KV、延展物料、导视与社交媒体配图。"
+        data-meta="活动视觉 · 2023">
+        <div class="card__media">
+          <img src="assets/images/cover-5.svg" alt="活动主视觉作品封面" loading="lazy" />
+        </div>
+        <div class="card__info">
+          <h3>文化活动主视觉</h3>
+          <p>活动视觉 · 2023</p>
+        </div>
+      </article>
+
+              <!-- 卡片 2：海报 / 包装（图片） -->
+      <article class="card" data-category="poster" data-href="project.html?id=poster-01"
+        data-title="节气主题系列海报"
+        data-desc="以二十四节气为线索的系列海报，通过版式、色彩与图形语言传达季节情绪，共 12 张。"
+        data-meta="海报设计 · 2024">
+        <div class="card__media">
+          <img src="assets/images/siyu.jpg" alt="海报作品封面" loading="lazy" />
+        </div>
+        <div class="card__info">
+          <h3>丝域养发品牌店铺设计</h3>
+          <p>店铺设计 · 2026</p>
+        </div>
+      </article>
+
+      <!-- 卡片 3：动态视频（本地 mp4） -->
+      <article class="card" data-category="motion" data-href="project.html?id=motion-01"
+        data-title="品牌开场动态 Logo"
+        data-desc="为品牌发布会制作的开场动态标识，节奏与音效配合，用于大屏与短视频片头。"
+        data-meta="动态视觉 · 2025">
+        <div class="card__media card__media--video">
+          <!-- ✏️ 本地视频：把 src 换成你的 mp4；没有视频时可暂时保留占位封面图 -->
+          <video src="assets/videos/demo.mp4" poster="assets/images/cover-3.svg" muted loop playsinline preload="none"></video>
+          <span class="badge-video">VIDEO</span>
+        </div>
+        <div class="card__info">
+          <h3>品牌开场动态 Logo</h3>
+          <p>动态视觉 · 2025</p>
+        </div>
+      </article>
+
+      <!-- 卡片 4：包装（图片） -->
+      <article class="card" data-category="poster" data-href="project.html?id=poster-02"
+        data-title="茶饮系列包装设计"
+        data-desc="面向年轻消费群体的茶饮包装体系：主视觉插画、瓶身标签与礼盒结构，兼顾货架识别度与落地成本。"
+        data-meta="包装设计 · 2024">
+        <div class="card__media">
+          <img src="assets/images/cover-4.svg" alt="包装设计作品封面" loading="lazy" />
+        </div>
+        <div class="card__info">
+          <h3>茶饮系列包装设计</h3>
+          <p>包装设计 · 2024</p>
+        </div>
+      </article>
+
+      <!-- 卡片 5：品牌（图片） -->
+      <article class="card" data-category="brand" data-href="project.html?id=brand-02"
+        data-title="文化活动主视觉"
+        data-desc="为城市文化艺术节设计的主视觉系统：主 KV、延展物料、导视与社交媒体配图。"
+        data-meta="活动视觉 · 2023">
+        <div class="card__media">
+          <img src="assets/images/cover-5.svg" alt="活动主视觉作品封面" loading="lazy" />
+        </div>
+        <div class="card__info">
+          <h3>文化活动主视觉</h3>
+          <p>活动视觉 · 2023</p>
+        </div>
+      </article>
+
+      <!-- 卡片 6：动态视频（本地 mp4） -->
+      <article class="card" data-category="motion" data-href="project.html?id=motion-02"
+        data-title="产品宣传片片段"
+        data-desc="产品上市宣传短片的动态包装：分镜、字幕动效、转场与调色，成片 30 秒。"
+        data-meta="短视频 · 2023">
+        <div class="card__media card__media--video">
+          <video src="assets/videos/demo2.mp4" poster="assets/images/cover-6.svg" muted loop playsinline preload="none"></video>
+          <span class="badge-video">VIDEO</span>
+        </div>
+        <div class="card__info">
+          <h3>产品宣传片片段</h3>
+          <p>短视频 · 2023</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ 联系方式 ============ -->
+  <section class="section section--contact" id="contact">
+    <h2 class="section__title">有项目想合作？</h2>
+    <p class="contact__desc">欢迎通过邮件或社交平台联系我，也可以下载我的简历。</p>
+    <div class="contact__actions">
+      <!-- ✏️ 在这里改：邮箱 -->
+      <a class="btn btn--primary" href="mailto:yourname@example.com">1320647931@qq.com</a>
+      <!-- ✏️ 可选：简历 PDF，放到 assets/ 目录后改 href -->
+      <a class="btn btn--ghost" href="assets/resume.pdf" download>下载简历</a>
+    </div>
+    <ul class="contact__social">
+      <!-- ✏️ 在这里改：社交链接，不需要的直接删掉整行 -->
+      <li><a href="#" target="_blank" rel="noopener">Behance</a></li>
+      <li><a href="#" target="_blank" rel="noopener">站酷</a></li>
+      <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="#" target="_blank" rel="noopener">微信：15677375422</a></li>
+    </ul>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 YOUR NAME · Designed & Built by yourself</p>
+  </footer>
+
+  <!-- ============ 作品详情弹窗（弹窗内长页面滚动） ============ -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__mask" data-close></div>
+    <!-- modal__scroll：真正负责上下滚动的容器 -->
+    <div class="modal__scroll" id="modalScroll">
+      <div class="modal__panel">
+        <button class="modal__close" data-close aria-label="关闭">×</button>
+        <!-- 多图 / 视频纵向排列在这里，可一直往下滚 -->
+        <div class="modal__gallery" id="modalMedia"></div>
+        <div class="modal__text">
+          <p class="modal__meta" id="modalMeta"></p>
+          <h3 id="modalTitle"></h3>
+          <p id="modalDesc"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+
+  <!--
+    📌 嵌入外部视频示例（B站 / YouTube / Vimeo）——不需要本地 mp4 时用这个：
+    把卡片里的 <video>…</video> 整段替换为：
+
+    <div class="card__media card__media--embed">
+      <iframe src="https://player.bilibili.com/player.html?bvid=BVxxxxxx&autoplay=0"
+              title="视频播放器" frameborder="0"
+              allowfullscreen></iframe>
+      <span class="badge-video">VIDEO</span>
+    </div>
+
+    注意：弹窗详情里的视频目前取卡片封面图；如需弹窗播放外部视频，可在 js/main.js 里扩展。
+  -->
+</body>
+</html>

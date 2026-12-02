@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#3d4a3e"/>
+  <circle cx="620" cy="150" r="120" fill="none" stroke="#f4f2ee" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="60" y="320" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#f4f2ee">05 / CAMPAIGN</text>
+  <text x="60" y="370" font-family="Inter, sans-serif" font-size="18" fill="#f4f2ee" fill-opacity="0.7">替换为你的作品封面图</text>
+</svg>
